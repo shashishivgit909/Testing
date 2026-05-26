@@ -1,2 +1,2 @@
-./node_modules
+node_modules
 # ./env.    //  need not to push on github , but done to make availiable for evaluation.
